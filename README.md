@@ -10,4 +10,4 @@ A serious sci-fi tower defense game with a strategy campaign, built in **Godot 4
 | `docs/` | Design docs and the [roadmap](docs/ROADMAP.md) |
 
 ## Status
-Phase 0 (setup) is done. Next is Phase 1, the lore bible; see the [roadmap](docs/ROADMAP.md).
+Phase 0 (setup) and Phase 1 (lore bible, `docs/lore/`) are done. Phase 2, game design, is in progress; see the [roadmap](docs/ROADMAP.md).

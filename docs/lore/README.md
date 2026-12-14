@@ -1,6 +1,6 @@
 # Lore Bible
 
-*Phase 1 of the [roadmap](../ROADMAP.md). Status: **core decisions made. Final sign-off pending (Gate 1)**.*
+*Phase 1 of the [roadmap](../ROADMAP.md). Status: **✅ signed off 14 Dec 2026 (Gate 1)**.*
 
 | Doc | What's in it |
 |---|---|
