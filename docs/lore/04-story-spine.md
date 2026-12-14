@@ -8,7 +8,7 @@
 
 ## 1. Synopsis
 
-Three years after House Saveth fell, Ithren, its last son, lives among the faithful on Vaharen's frozen dark edge. When the Ordinate starts cutting the oldest keeping-fields, the faithful rise as the Warding, and Ithren becomes their commander: useful, not trusted. The campaign marches 900 km sunward through five regions, and the sun climbs with it, from below the Rime's horizon to the eternal dawn over Imareth. In the Quarry Lands Ithren finds his father's ledger: the family did not stumble into the Empire's notice, it invited it, with the secret blessing of Auvel, the deep listener who now blesses the Ordinate's cuts. Every act asks what the living owe the dead: consecrate or salvage, mercy or reprisal, confess or hide. At the palace gate the man who killed his brother surrenders, and Ithren must choose: take his father's throne (Ending A, the Crown), or read his father's crimes aloud and give the city away (Ending B, the Confession).
+Three years after House Saveth fell, Imrahel, its last son, lives among the faithful on Vaharen's frozen dark edge. When the Ordinate starts cutting the oldest keeping-fields, the faithful rise as the Warding, and Imrahel becomes their commander: useful, not trusted. The campaign marches 900 km sunward through five regions, and the sun climbs with it, from below the Rime's horizon to the eternal dawn over Imareth. In the Quarry Lands Imrahel finds his father's ledger: the family did not stumble into the Empire's notice, it invited it, with the secret blessing of Auvel, the deep listener who now blesses the Ordinate's cuts. Every act asks what the living owe the dead: consecrate or salvage, mercy or reprisal, confess or hide. At the palace gate the man who killed his brother surrenders, and Imrahel must choose: take his father's throne (Ending A, the Crown), or read his father's crimes aloud and give the city away (Ending B, the Confession).
 
 ---
 
@@ -34,12 +34,23 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 - **Line:** *"The dead forgive. It is the living who keep accounts."*
 - **Appears:** intro (unnamed), Act II, Act III, Act IV parley, Act V (taken in the Sounding Halls).
 
-### 2.3 Who leaked it: PROPOSAL, developer may veto
+### 2.3 Who leaked it: the Ordinate *(decided)*
 
-- **Proposal:** Liseth took the deal to **Ammaro**, who had known her mother, a month before the fall. He carried it to the Hush. Her act of conscience set off the riots, the pretext and the landing that killed her family.
-- **Ithren learns it late:** Mennar tells him in Act V, and Lirra confirms it with words Ammaro left with her.
-- **Why it works:** it explains why Ammaro opened the door to a Saveth, and denies Ithren the one person to blame he wants.
-- **If vetoed:** cut the Act V reveal and Ammaro's words. Nothing else depends on it.
+- **Iloren alone is at fault.** His greed opened the door. The Ordinate only pushed.
+- **How the leak happened:** once the house refused the "full cession", the Residency's envoy had the deal leaked to the Hush and the broadsheets. That collapsed the house's legitimacy and created the pretext for landing troops.
+- **When Imrahel learns it:** Mennar confirms it in Act V. *"Your father built the gallows. They only kicked the stool."*
+- **Liseth:** she learned of the deal a month before the fall and fought Iloren over it, but she told no one. Her intro panel stays.
+
+### 2.4 The epithet: Ruv Ussar, "the Ember in the Dark" *(decided)*
+
+There is no prophecy. It's an **earned name that starts as an insult**:
+1. **At first, a jibe.** The Nuuvai already call his house "the sun-blind". When he arrives, they mock him as *Ves-Ussar*, "the voice that came into the dark": the prince who talks too much.
+2. **Then, hope.** After the Round Door (1.3), an old fireside saying gets attached to him: *"When the world is darkest, someone carries an ember out of the sun."* People start calling him **Ruv Ussar**, and it spreads from beacon to beacon.
+3. **The faith splits over it.** Unbroken listeners claim they heard the name in the Listening Wall. The Echo school says it's a story people need.
+4. **It gets weaponised.** Vardt's broadcasts mock "the Ember". Auvel calls it heresy.
+5. **His temptation:** leaning on the myth to win loyalty would be his father's path, using people. Several choices let him use it or refuse it (see section 5).
+
+**How this differs from Dune:** no one planted the myth, it isn't a prophecy, and it doesn't lead to a holy war. His real temptation is riches and the crown.
 
 ---
 
@@ -51,7 +62,7 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 | II | Calveth, the Thaw | 0°: red rim | first hope, fog | 4 | Edvin | none |
 | III | Orrun, the Quarry Lands | 1–2°: disc on skyline | guilt, industry | 4 | Orro | Orro |
 | IV | Ruvenn, the Ember Stair | 3–4°: clearly up | holy ground, siege | 4 | Velle | Lirra, Haavo |
-| V | Imareth | 5°: eternal dawn | cost, judgement | 4 | — | Velle, Edvin |
+| V | Imareth | 5°: eternal dawn | cost, judgement | 4 | Imrahel himself (5.4) | Velle, Edvin |
 
 **19 battles,** one hero each, chosen from those available unless fixed.
 
@@ -62,8 +73,8 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 ### Act I — The Rime
 
 - **Sun / mood:** Ishe below the horizon; indigo dusk, aurora, lamp-lit caves. Grief.
-- **Goal:** defend the oldest fields, turn grief into rebellion, earn Ithren a place at the fire.
-- **Enemy:** Askett as a radio voice; Vardt's wanted posters bearing Ithren's face.
+- **Goal:** defend the oldest fields, turn grief into rebellion, earn Imrahel a place at the fire.
+- **Enemy:** Askett as a radio voice; Vardt's wanted posters bearing Imrahel's face.
 
 | # | Battle | Site | Held, and why | Story beat | Heroes |
 |---|---|---|---|---|---|
@@ -80,7 +91,11 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 - **Return them under truce, to be burned:** *Lore:* Askett notices. *Play:* he surrenders a wave earlier in 5.4.
 - **Leave them on the ice:** *Play:* Nuuvai morale +; **Crown mark.**
 
-**Act end:** Marisel was right; a camp burned for sheltering a prince. But the Round Door held. The Council lights the ridge beacon and beacons answer across the Rime. Tovan votes to march: *"For the dead. Not for him."*
+**Act end:** Marisel was right; a camp burned for sheltering a prince. But the Round Door held. The Council lights the ridge beacon and beacons answer across the Rime. Around the fires, the mocking *Ves-Ussar* has become **Ruv Ussar**, "the Ember in the Dark". Tovan votes to march: *"For the dead. Not for him. Not for any ember."*
+
+**The Name at the Fires** (Act I end; the epithet)
+- **Embrace it:** *Play:* recruits are cheaper and morale is higher. *Lore:* Ruuna and the Echo school grow uneasy. Leaning on the myth counts as a **Crown mark** if he keeps doing it (also in Act IV).
+- **Refuse it:** *Lore:* Ammaro approves; the name spreads anyway, more slowly. Leans toward Ending B.
 
 ### Act II — The Thaw
 
@@ -91,7 +106,7 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 | # | Battle | Site | Held, and why | Story beat | Heroes |
 |---|---|---|---|---|---|
 | 2.1 | The Mill Ford | mill-town ford | The only ford, and a Hessai village feeding the Warding | The elders "pay whoever rules"; their young open the sluices on the hovercraft. | Any |
-| 2.2 | The Grave Island | grave island, exposed by draining | A keeping-field awaiting the cut | Ithren watches a listener bless a cut. Lirra knows him: Auvel. He escapes. | Any |
+| 2.2 | The Grave Island | grave island, exposed by draining | A keeping-field awaiting the cut | Imrahel watches a listener bless a cut. Lirra knows him: Auvel. He escapes. | Any |
 | 2.3 | The Pump Dam | pump station and dam | Shutting it refloods the islands and starves the mines | An Assay engineer unlocks the station and walks out with his buried reports. | **Edvin joins** |
 | 2.4 | The Fog Causeway | fog-bound causeway | The road the fort's relief column must take | Edvin turns a captured gun on its convoy. Askett's voice orders retreat. | Any |
 
@@ -129,7 +144,7 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 - **Pardon them for their maps:** *Play:* +1 build plot at 3.4; Kalvai morale −; **Orro at risk.**
 
 **Act end: The Ledger.** Edvin decrypts the core: Iloren's ledger, on the traders' slate. Oldest fields chosen for their seams; what selm can do, told to the traders; only the living families' fields refused; one line of approval from Auvel. Orro reads his own wages in it. Haavo, who escorted those meetings, says nothing.
-- **Confess:** Ithren reads it to the Council, Auvel included. **Ending A locked out.**
+- **Confess:** Imrahel reads it to the Council, Auvel included. **Ending A locked out.**
 - **Hide:** he pockets the slate. Edvin: *"I won't lie for you. I just won't speak."*
 
 ### Act IV — The Ember Stair
@@ -165,9 +180,9 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 | 5.1 | The Cordon | Lower Terraces docks, Cordon gate | Velle's quarter, which rises once the gate opens | Velle opens it from inside. **Velle at risk.** Mennar is taken at the docks. | Any |
 | 5.2 | The Silencing Works | lakeshore refineries | The stacks, held while shut down or seized | Edvin goes into the control hall. **Edvin at risk** if shutting down. | Any |
 | 5.3 | The Sounding Halls | Orvessa | The Remembered's galleries and Neeva's niche, above the survey shafts | Nothing answers at Neeva's seat. Lirra: *"Too new to answer is not empty."* Auvel is given to the Hush. | Any |
-| 5.4 | The Palace Gate | the Dawn Seat's gate, where Tharo fell | The last approach to the Crown | **Final boss: Askett.** His column broken, he surrenders. | Any |
+| 5.4 | The Palace Gate | the Dawn Seat's gate, where Tharo fell | The last approach to the Crown | **Final boss: Askett.** Imrahel takes the field himself for the first time. | **Imrahel fixed** (automatic: proof of how far he has come) |
 
-**Mennar** (after 5.1). He confirms the ledger, then tells the last secret: Liseth took it to the Hush. Lirra gives Ammaro's words: *"She brought it to me. I brought it to the Hush. Neither of us knew the price."*
+**Mennar** (after 5.1). He confirms the ledger, then tells the last secret: the Residency leaked the deal itself to bring the house down. *"Your father built the gallows. They only kicked the stool."*
 - **Execute:** **Crown mark**; Ruuna leaves; Velle never forgives it.
 - **Exile:** neutral.
 - **Let the city judge:** leans B.
@@ -176,8 +191,9 @@ Both stories are technically true. Iloren never lied in writing; he chose which 
 - **Shut it down:** the city's drone stops after three years. **Edvin at risk.**
 - **Seize it:** the stacks hum on under new owners. *Play:* late tech surge; +1 salvage.
 
-**Act end: Askett** kneels where Tharo died, visor open on his photo-tag: *"I've no quarrel with your dead, boy. I've a quarrel with time."*
-- **Send him home:** leans B. **Execute:** **Crown mark.**
+**Act end: the revenge (cutscene, every playthrough).** The battle is won. Askett, his column broken, stands where Tharo died, visor open on his photo-tag: *"I've no quarrel with your dead, boy. I've a quarrel with time."* Imrahel kills him with his own hand.
+- **The cost:** the Ulenna forbids revenge. Imrahel "carries silence": a listener must release him before he may enter the Sounding Halls. In Ending B, Lirra does it. In Ending A, no one is asked.
+- **Why Askett:** he killed Tharo, and Imrahel has faced him three times. Revenge happens in both endings; what differs is what Imrahel does with power afterwards.
 
 Then the throne hall: Vardt does not fight; she argues. The ending follows.
 
@@ -201,7 +217,7 @@ Then the throne hall: Vardt does not fight; she argues. The ending follows.
 | Vardt's Terms (IV) | Keep terms | Refuse publicly | — |
 | Silencing Works (V) | Seize* | Shut down | Shut down: Edvin |
 | Mennar (V) | Execute | City judges | Execute: Ruuna leaves |
-| Askett (V) | Execute | Send home | — |
+| The Name at the Fires (I) | Embrace the myth | Refuse it | — |
 
 \* Salvaging at 3+ of the 4 sites earns **one** Crown mark, so salvage stays tempting without making A automatic.
 
@@ -228,20 +244,20 @@ Then the throne hall: Vardt does not fight; she argues. The ending follows.
 |---|---|---|---|---|
 | 1 | Extreme wide | Imareth's terraces above the Mirror; the copper sun on the horizon, its reflection fixed on the lake. | *Vaharen, the held world. Over Imareth the sun has never risen and never set.* | Dawn gold, rose. Timeless. |
 | 2 | Low angle | The Giving at the Sounding Halls' darkward arch: a family humming, a tall listener (Auvel) striking his rod; lilac selm. | *Here the dead are given to the stone. Over centuries the selm grows around them, and keeps them.* | Lilac in warm shadow. Reverent. |
-| 3 | Over the shoulder | Palace gallery: Iloren and traders over wine, a map marked on old fields; Mennar beside him; Ithren, 17, pouring; Haavo at the door. | Trader: *"Survey rights only?"* Iloren: *"Abandoned fields. No one living will miss them."* | Gold; one cold blue cuff-light. Uneasy. |
-| 4 | Wide, lonely | Liseth barefoot at a keeping-field cairn, palms on stone, a bone-white token in hand. | *A month before the end, Ithren's mother went to the stone alone.* | Muted rose, long shadow. |
+| 3 | Over the shoulder | Palace gallery: Iloren and traders over wine, a map marked on old fields; Mennar beside him; Imrahel, 17, pouring; Haavo at the door. | Trader: *"Survey rights only?"* Iloren: *"Abandoned fields. No one living will miss them."* | Gold; one cold blue cuff-light. Uneasy. |
+| 4 | Wide, lonely | Liseth barefoot at a keeping-field cairn, palms on stone, a bone-white token in hand. | *A month before the end, Imrahel's mother went to the stone alone.* | Muted rose, long shadow. |
 | 5 | Crowded montage | Crowds at field fences, Kalvai throwing down tools, a listener's rod raised in denunciation, a broadsheet: SAVETH SOLD THE KEPT. | *Then the deal was everywhere. The Hush denounced the house. No one said who told them.* | Hot orange, dust, motion. |
 | 6 | Extreme wide, from below | Square grey ships over the Mirror; white grid emblems; Corps columns. | *The Ordinate came to protect its citizens and collect its debt. It called this "settlement".* | Steel and cyan cutting gold. |
-| 7 | Through a half-open door | A Residency envoy offers a document; Iloren pushes it back. Ithren's eye in foreground. | Iloren: *"The fields of the living? Never. Not for any debt."* | Dim gold, hard cyan rim. |
+| 7 | Through a half-open door | A Residency envoy offers a document; Iloren pushes it back. Imrahel's eye in foreground. | Iloren: *"The fields of the living? Never. Not for any debt."* | Dim gold, hard cyan rim. |
 | 8 | Low, dramatic | The palace gate: a broad armoured man with a conscript-red band fires; Tharo falls; a seal ring cracks on stone. | *(silent)* | Muzzle white, oxblood, smoke. |
-| 9 | Close, cramped | Burning servants' passage. Liseth presses the token into Ithren's hand; Neeva behind her. | Liseth: *"Go with Haavo. I'll bring Neeva."* | Fire swallowing everything. |
-| 10 | From behind | Haavo carries Ithren through smoke, a torn gate panel as shield; Tharo's ring in Ithren's fist. | Haavo: *"Don't look back, boy."* | Smoke grey, embers. |
+| 9 | Close, cramped | Burning servants' passage. Liseth presses the token into Imrahel's hand; Neeva behind her. | Liseth: *"Go with Haavo. I'll bring Neeva."* | Fire swallowing everything. |
+| 10 | From behind | Haavo carries Imrahel through smoke, a torn gate panel as shield; Tharo's ring in Imrahel's fist. | Haavo: *"Don't look back, boy."* | Smoke grey, embers. |
 | 11 | Extreme wide | Refugees walking darkward; the sun sinking behind them. | *They walked darkward for forty sleeps, until the sun went under the world.* | Copper fading to indigo. |
 | 12 | Lamp-lit medium | A round stone door. Ammaro holds the token to his chest lamp; Tovan and Marisel wary behind. | Ammaro: *"The stone does not punish children for their parents, and neither will I."* | Indigo, one warm lamp. |
-| 13 | Three-strip montage | Ithren hauling ice; burying a stranger; shooting in the dark. | *Three years. He hauled ice, buried strangers, learned to shoot. They fed him. They did not trust him.* | Cold blues, labour. |
+| 13 | Three-strip montage | Imrahel hauling ice; burying a stranger; shooting in the dark. | *Three years. He hauled ice, buried strangers, learned to shoot. They fed him. They did not trust him.* | Cold blues, labour. |
 | 14 | Wide, dynamic | A breaker rig on a cairn-marked keeping-field, cyan lights; seats cracking with jagged sound lines; Lirra running at it. | *In the third year, the Ordinate came for the oldest dead.* SFX: the screaming. | Cyan on indigo, lilac shards. |
 | 15 | Title card | The title over one selm column, dark core showing. | **[TITLE]** | Indigo, lilac, copper. |
-| 16 | Top-down | The war table: Ithren sets a marker on the field. | Lirra, by radio: *"Hold the field. Whatever you are, hold it."* | Lamp gold. Cut to 1.1. |
+| 16 | Top-down | The war table: Imrahel sets a marker on the field. | Lirra, by radio: *"Hold the field. Whatever you are, hold it."* | Lamp gold. Cut to 1.1. |
 
 ---
 
@@ -249,9 +265,9 @@ Then the throne hall: Vardt does not fight; she argues. The ending follows.
 
 **After Act I: The Beacon**
 1. Marisel among the burned domes, silent.
-2. The Council in the cave: Tovan, Marisel, Ammaro, Ithren at the map.
+2. The Council in the cave: Tovan, Marisel, Ammaro, Imrahel at the map.
 3. Haavo's Hearing at the Listening Wall; the sash goes on.
-4. Ithren pins his own wanted poster to the war table.
+4. Imrahel pins his own wanted poster to the war table.
 5. The march leaves the Rime, copper glow ahead.
 
 **After Act II: Structure**
@@ -261,7 +277,7 @@ Then the throne hall: Vardt does not fight; she argues. The ending follows.
 4. The column crosses open ground under the red rim.
 
 **After Act III: The Slate** (two versions)
-- *Confessed:* Ithren reads to the Council → Tovan walks out with his hunters → Orro sits beside him: *"Now we're both paying."* → Lirra alone with Auvel's name.
+- *Confessed:* Imrahel reads to the Council → Tovan walks out with his hunters → Orro sits beside him: *"Now we're both paying."* → Lirra alone with Auvel's name.
 - *Hidden:* the slate slides into his coat → Haavo meets his eye: he knew → Vardt's broadcast reads it to the band → Lirra walks out of camp.
 
 **After Act IV: The Top Step**
@@ -269,37 +285,42 @@ Then the throne hall: Vardt does not fight; she argues. The ending follows.
 2. Lirra carrying his rod.
 3. Velle unrolls a drain map of the city.
 4. Imareth below: the Mirror, the stacks, banners over the shattered gallery.
-5. Ithren turning Tharo's cracked ring in his fingers.
+5. Imrahel turning Tharo's cracked ring in his fingers.
 
 ---
 
 ## 8. Endings
 
 ### A: The Crown (7 panels)
-1. Throne hall: Vardt still reasoning; Ithren raises the pistol. Cut on the shot.
+1. Throne hall: Vardt still reasoning; Imrahel raises the pistol. Cut on the shot.
 2. Coronation on the Crown steps; Tharo's ring rebanded in gold.
 3. Ruuna's seat bare; Lirra at the back, leaving.
 4. Auvel, in new robes, performing the releasing at the Works, now under the Saveth crest.
 5. A traders' ship settling on the Landing Yards.
 6. The signing: a new extraction charter "on better terms".
-7. Framed like intro panel 3: Ithren pours the traders' wine. Caption: *"Better terms."*
+7. Framed like intro panel 3: Imrahel pours the traders' wine. Caption: *"Better terms."*
 
-### B: The Confession (7 panels)
-1. Ithren lowers the pistol; Vardt is led out "for trial before the city".
+### B: The Ember (7 panels)
+*He breaks his father's path: no crown, no riches. He becomes one with the people and the land.*
+1. Imrahel lowers the pistol; Vardt is led out "for trial before the city".
 2. On the Lower Terraces steps he reads the ledger aloud; Hessai brims all face one way.
 3. Auvel's name is read; among guards, he bows his head.
-4. The cracked ring is set on the steps. Listeners (the Quiet, if spared) and rebel captains take the council chairs.
-5. The Works stand dark, or Askett boards a lander home, by choices.
-6. The Hearing in the Sounding Halls: the surviving Remembered in sashes. Lirra raises Ammaro's rod over the stone.
-7. Black. A low hum begins. The game ends before we hear whether his name is sung.
+4. The cracked ring and the palace keys are set on the steps. Listeners (the Quiet, if spared) and rebel captains take the council chairs. He takes none.
+5. Lirra releases him from his silence at the Sounding Halls' arch. The Remembered stand in their sashes.
+6. Darkward road: Imrahel walks with the Nuuvai back toward the Rime, carrying nothing but a lamp. The sun sinks behind him, as it did in intro panel 11, but this time he's going home.
+7. Black. A low hum begins. Was the name "Ruv Ussar" just sung into the stone? The game ends before we know.
 
 ---
 
 ## 9. Open questions
 
-1. **Liseth as the leaker, through Ammaro:** keep or veto?
-2. **Auvel's rank:** is the former deep listener of the Sounding Halls right, or too central?
-3. **Ending A lock:** hidden ledger plus 4 Crown marks, then player choice; or always offer A at the end?
-4. **Ruuna leaving:** permanent, or back for Ending B's epilogue?
-5. **Battle 5.3 at Neeva's grave** (03's question 5): a battle, or a cutscene?
-6. **Ithren playable in 5.4,** as 03 optionally suggests?
+*Decided 14 Dec 2026:*
+- the Ordinate leaked the deal;
+- Auvel stays;
+- Ending A is offered only when its conditions are met;
+- Imrahel is the fixed hero in 5.4, followed by the revenge cutscene;
+- the epithet is Ruv Ussar.
+
+*Still open:*
+1. **Ruuna leaving:** permanent, or back for Ending B's epilogue?
+2. **Battle 5.3 at Neeva's grave:** a battle, or a cutscene?
