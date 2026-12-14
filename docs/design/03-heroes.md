@@ -212,7 +212,7 @@ An oxblood band across the top of the pre-battle screen, with the hero's sash ic
 
 ### 5.5 When a hero falls
 - **In battle:** one held note. The hero bows their head and the sash slips to the ground; the portrait becomes a folded sash.
-- **No undo:** the fall is saved at once; restarting does not undo it.
+- **When a fall is final (decided 14 Dec 2026):** by default the results screen offers "Replay the battle to try to save them", and the fall is committed only when the player presses **Continue**. An optional **Ironman** setting (chosen at campaign start) saves the fall instantly; restarting cannot undo it.
 - **Results screen:** *"Orro fell at the Old Galleries."*
 - **Next interlude, the Giving:** two panels. The sash is given to the stone with them, and a namesinger sings the name. UI copy: **"Orro is kept."** At every later Hearing, the fallen names are spoken into the hum first.
 - **Book of the Kept:** their page gains a sash ribbon, with where they fell, their deed and their last line.
@@ -241,4 +241,4 @@ Each slot shows portrait, level, catch-up badge, one line and the **name-sash**:
 
 - **01 Towers:** wardens and Warding troops count as allied soldiers; towers can be **jammed** (01 and 02 term); Rockfall clears a Last Stand ring.
 - **02 Enemies:** hidden and tower-disabling enemies; Lirra's exception to the rite; Askett "broken", never killed, in 5.4.
-- **04 Campaign:** at-risk heroes fixed; a hero post per map; falls save at once; catch-up badges; Giving panels in interludes.
+- **04 Campaign:** at-risk heroes fixed; a hero post per map; falls commit on Continue (Ironman: instantly); catch-up badges; Giving panels in interludes.

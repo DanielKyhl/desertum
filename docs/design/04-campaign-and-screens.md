@@ -299,6 +299,8 @@ Sash script and SFX lettering are drawn as art.
 - **Between waves:** the moment each wave is called. It stores towers, gold, seats, the hero, cooldowns, the wave index and surviving enemies (path progress, HP).
 - **Continue** offers "Resume 3.2 at wave 5", Restart, or Map. There are no manual saves.
 
+**Ironman (optional, chosen at campaign start):** hero falls are saved instantly and cannot be undone by replaying. Off by default.
+
 **Difficulty**
 - Changeable from the map between battles. Stars count on all modes.
 - **Fall rules are the same in every mode,** because they are story.

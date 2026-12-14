@@ -1,6 +1,6 @@
 # Game Design
 
-*Phase 2 of the [roadmap](../ROADMAP.md). Status: **draft, awaiting your approval (Gate 2)**.*
+*Phase 2 of the [roadmap](../ROADMAP.md). Status: **✅ signed off 14 Dec 2026 (Gate 2)**.*
 
 | Doc | What's in it |
 |---|---|
@@ -22,7 +22,5 @@
   
   Tier 4 opens in Act II. Until its own choice happens, a line uses a provisional branch set by the Broken Rig choice.
 
-## Open decision for you
-**When is a hero's fall final?**
-- **A. Instantly (harsh):** the fall saves at once, and restarting can't undo it. This is how 03 is written.
-- **B. On Continue (forgiving):** the results screen offers "Replay the battle to try to save them". The fall becomes permanent only when you press Continue. This is how 04 is written.
+## Decided
+- **Hero falls:** **B** by default: replay to try to save them, and the fall is final only on Continue. Plus an optional **Ironman** setting where falls are final instantly.
