@@ -1,0 +1,16 @@
+# Godot
+.godot/
+*.translation
+/game/export_presets.cfg
+/builds/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.tmp
+
+# Blender autosaves
+*.blend1
+*.blend2
